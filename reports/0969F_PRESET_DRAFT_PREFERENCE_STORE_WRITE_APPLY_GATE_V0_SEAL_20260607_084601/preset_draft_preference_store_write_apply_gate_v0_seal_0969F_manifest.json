@@ -1,0 +1,21 @@
+{
+  "stage_id": "0969F_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_GATE_V0_SEAL",
+  "final_status": "SEALED_WITH_HOLD",
+  "zip_file": "preset_draft_preference_store_write_apply_gate_v0_seal_0969F_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/preset_draft_preference_store_write_apply_gate_v0_seal_0969F.md",
+    "docs/foundation/preset_draft_preference_store_write_apply_gate_v0_seal_0969F.json",
+    "outputs/preset_draft_preference_store_write_gate_0969B/write_surface_inventory_0969B.json",
+    "outputs/preset_draft_preference_store_write_gate_0969C/write_apply_decision_gate_0969C.json",
+    "outputs/preset_draft_preference_store_write_gate_0969E/write_apply_gate_smoke_0969E.json",
+    "outputs/preset_draft_preference_store_write_gate_0969F/write_apply_gate_v0_seal_0969F.json",
+    "scripts/validate_preset_draft_preference_store_write_apply_gate_v0_seal_0969F.py",
+    "reports/0969F_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_GATE_V0_SEAL_20260607_084601/preset_draft_preference_store_write_apply_gate_v0_seal_0969F_result.json",
+    "reports/0969F_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_GATE_V0_SEAL_20260607_084601/preset_draft_preference_store_write_apply_gate_v0_seal_0969F_checklist.json",
+    "reports/0969F_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_GATE_V0_SEAL_20260607_084601/preset_draft_preference_store_write_apply_gate_v0_seal_0969F_report.md",
+    "reports/0969F_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_GATE_V0_SEAL_20260607_084601/preset_draft_preference_store_write_apply_gate_v0_seal_0969F_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true
+}

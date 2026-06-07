@@ -1,0 +1,17 @@
+{
+  "stage_id": "0969A_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_GATE_SCOPE_CONTRACT",
+  "final_status": "CONTRACT_PASS",
+  "zip_file": "preset_draft_preference_store_write_apply_gate_scope_contract_0969A_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/preset_draft_preference_store_write_apply_gate_scope_contract_0969A.md",
+    "docs/foundation/preset_draft_preference_store_write_apply_gate_scope_contract_0969A.json",
+    "scripts/validate_preset_draft_preference_store_write_apply_gate_scope_contract_0969A.py",
+    "reports/0969A_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_GATE_SCOPE_CONTRACT_20260607_084601/preset_draft_preference_store_write_apply_gate_scope_contract_0969A_result.json",
+    "reports/0969A_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_GATE_SCOPE_CONTRACT_20260607_084601/preset_draft_preference_store_write_apply_gate_scope_contract_0969A_checklist.json",
+    "reports/0969A_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_GATE_SCOPE_CONTRACT_20260607_084601/preset_draft_preference_store_write_apply_gate_scope_contract_0969A_report.md",
+    "reports/0969A_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_GATE_SCOPE_CONTRACT_20260607_084601/preset_draft_preference_store_write_apply_gate_scope_contract_0969A_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true
+}

@@ -1,0 +1,19 @@
+{
+  "stage_id": "0969C_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_DECISION_GATE",
+  "final_status": "HOLD",
+  "zip_file": "preset_draft_preference_store_write_apply_decision_gate_0969C_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/preset_draft_preference_store_write_apply_decision_gate_0969C.md",
+    "docs/foundation/preset_draft_preference_store_write_apply_decision_gate_0969C.json",
+    "outputs/preset_draft_preference_store_write_gate_0969B/write_surface_inventory_0969B.json",
+    "outputs/preset_draft_preference_store_write_gate_0969C/write_apply_decision_gate_0969C.json",
+    "scripts/validate_preset_draft_preference_store_write_apply_decision_gate_0969C.py",
+    "reports/0969C_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_DECISION_GATE_20260607_084601/preset_draft_preference_store_write_apply_decision_gate_0969C_result.json",
+    "reports/0969C_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_DECISION_GATE_20260607_084601/preset_draft_preference_store_write_apply_decision_gate_0969C_checklist.json",
+    "reports/0969C_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_DECISION_GATE_20260607_084601/preset_draft_preference_store_write_apply_decision_gate_0969C_report.md",
+    "reports/0969C_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_DECISION_GATE_20260607_084601/preset_draft_preference_store_write_apply_decision_gate_0969C_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true
+}

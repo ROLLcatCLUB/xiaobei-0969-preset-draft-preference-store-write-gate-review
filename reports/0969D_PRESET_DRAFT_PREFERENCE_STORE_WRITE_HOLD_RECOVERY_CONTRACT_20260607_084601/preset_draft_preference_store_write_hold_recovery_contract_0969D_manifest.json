@@ -1,0 +1,19 @@
+{
+  "stage_id": "0969D_PRESET_DRAFT_PREFERENCE_STORE_WRITE_HOLD_RECOVERY_CONTRACT",
+  "final_status": "CONTRACT_PASS",
+  "zip_file": "preset_draft_preference_store_write_hold_recovery_contract_0969D_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/preset_draft_preference_store_write_hold_recovery_contract_0969D.md",
+    "docs/foundation/preset_draft_preference_store_write_hold_recovery_contract_0969D.json",
+    "outputs/preset_draft_preference_store_write_gate_0969B/write_surface_inventory_0969B.json",
+    "outputs/preset_draft_preference_store_write_gate_0969C/write_apply_decision_gate_0969C.json",
+    "scripts/validate_preset_draft_preference_store_write_hold_recovery_contract_0969D.py",
+    "reports/0969D_PRESET_DRAFT_PREFERENCE_STORE_WRITE_HOLD_RECOVERY_CONTRACT_20260607_084601/preset_draft_preference_store_write_hold_recovery_contract_0969D_result.json",
+    "reports/0969D_PRESET_DRAFT_PREFERENCE_STORE_WRITE_HOLD_RECOVERY_CONTRACT_20260607_084601/preset_draft_preference_store_write_hold_recovery_contract_0969D_checklist.json",
+    "reports/0969D_PRESET_DRAFT_PREFERENCE_STORE_WRITE_HOLD_RECOVERY_CONTRACT_20260607_084601/preset_draft_preference_store_write_hold_recovery_contract_0969D_report.md",
+    "reports/0969D_PRESET_DRAFT_PREFERENCE_STORE_WRITE_HOLD_RECOVERY_CONTRACT_20260607_084601/preset_draft_preference_store_write_hold_recovery_contract_0969D_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true
+}

@@ -1,0 +1,18 @@
+{
+  "stage_id": "0969B_PRESET_DRAFT_PREFERENCE_STORE_WRITE_SURFACE_READONLY_INVENTORY",
+  "final_status": "PASS",
+  "zip_file": "preset_draft_preference_store_write_surface_readonly_inventory_0969B_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/preset_draft_preference_store_write_surface_readonly_inventory_0969B.md",
+    "docs/foundation/preset_draft_preference_store_write_surface_readonly_inventory_0969B.json",
+    "outputs/preset_draft_preference_store_write_gate_0969B/write_surface_inventory_0969B.json",
+    "scripts/validate_preset_draft_preference_store_write_surface_readonly_inventory_0969B.py",
+    "reports/0969B_PRESET_DRAFT_PREFERENCE_STORE_WRITE_SURFACE_READONLY_INVENTORY_20260607_084601/preset_draft_preference_store_write_surface_readonly_inventory_0969B_result.json",
+    "reports/0969B_PRESET_DRAFT_PREFERENCE_STORE_WRITE_SURFACE_READONLY_INVENTORY_20260607_084601/preset_draft_preference_store_write_surface_readonly_inventory_0969B_checklist.json",
+    "reports/0969B_PRESET_DRAFT_PREFERENCE_STORE_WRITE_SURFACE_READONLY_INVENTORY_20260607_084601/preset_draft_preference_store_write_surface_readonly_inventory_0969B_report.md",
+    "reports/0969B_PRESET_DRAFT_PREFERENCE_STORE_WRITE_SURFACE_READONLY_INVENTORY_20260607_084601/preset_draft_preference_store_write_surface_readonly_inventory_0969B_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true
+}

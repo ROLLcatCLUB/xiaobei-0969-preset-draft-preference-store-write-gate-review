@@ -1,0 +1,20 @@
+{
+  "stage_id": "0969E_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_GATE_SMOKE",
+  "final_status": "PASS",
+  "zip_file": "preset_draft_preference_store_write_apply_gate_smoke_0969E_review_package.zip",
+  "zip_entries": [
+    "docs/foundation/preset_draft_preference_store_write_apply_gate_smoke_0969E.md",
+    "docs/foundation/preset_draft_preference_store_write_apply_gate_smoke_0969E.json",
+    "outputs/preset_draft_preference_store_write_gate_0969B/write_surface_inventory_0969B.json",
+    "outputs/preset_draft_preference_store_write_gate_0969C/write_apply_decision_gate_0969C.json",
+    "outputs/preset_draft_preference_store_write_gate_0969E/write_apply_gate_smoke_0969E.json",
+    "scripts/validate_preset_draft_preference_store_write_apply_gate_smoke_0969E.py",
+    "reports/0969E_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_GATE_SMOKE_20260607_084601/preset_draft_preference_store_write_apply_gate_smoke_0969E_result.json",
+    "reports/0969E_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_GATE_SMOKE_20260607_084601/preset_draft_preference_store_write_apply_gate_smoke_0969E_checklist.json",
+    "reports/0969E_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_GATE_SMOKE_20260607_084601/preset_draft_preference_store_write_apply_gate_smoke_0969E_report.md",
+    "reports/0969E_PRESET_DRAFT_PREFERENCE_STORE_WRITE_APPLY_GATE_SMOKE_20260607_084601/preset_draft_preference_store_write_apply_gate_smoke_0969E_manifest.json"
+  ],
+  "manifest_minus_zip": [],
+  "zip_minus_manifest": [],
+  "zip_paths_use_forward_slash": true
+}
